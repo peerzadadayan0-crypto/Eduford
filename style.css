@@ -616,7 +616,7 @@ a {
 }
 
 .about-block::before {
-  content: "DEVELOPED BY stDAYAN";
+  content: "DEVELOPED BY DAYAN";
   position: absolute;
   top: 50%;
   left: 50%;
@@ -636,7 +636,7 @@ a {
 }
 
 .container::before {
-  content: "DEVELOPED BY stdayan";
+  content: "DEVELOPED BY DAYAN";
   position: absolute;
   top: 22%;
   left: 50%;
